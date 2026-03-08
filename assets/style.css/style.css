@@ -1,0 +1,93 @@
+body{
+font-family:Arial;
+background:#0f0f0f;
+color:white;
+margin:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:#000;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:100px 20px;
+}
+
+.profile{
+width:160px;
+border-radius:100px;
+}
+
+.btn{
+background:#00bfff;
+padding:10px 20px;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+section{
+padding:60px;
+}
+
+.card{
+background:#1b1b1b;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+}
+
+.skills span{
+background:#333;
+padding:10px;
+margin:5px;
+display:inline-block;
+border-radius:5px;
+}
+
+.gallery img{
+width:200px;
+margin:10px;
+border-radius:8px;
+}
+
+form input, form textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#00bfff;
+border:none;
+padding:10px 20px;
+color:white;
+cursor:pointer;
+}
+
+#chatbot{
+position:fixed;
+bottom:20px;
+right:20px;
+}
+
+#chatbox{
+display:none;
+background:#222;
+padding:20px;
+}
